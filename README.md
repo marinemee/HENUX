@@ -22,8 +22,6 @@ I built this as my final project for **Code in Place 2026**. I know that jumping
 3. Run the application:
    `python3 linux_helper.py` (or `python3 gui.py` for the graphical version)
 
-## 💬 A Note from the Developer
-Hi! I'm Samarine, a CS student with a passion for cybersecurity and quantum computing. This project was my first step into building accessible tools for the tech community. I’m a bit goofy and love a good challenge—building this helped me grow a lot!
 
 ---
 *Created with ❤️ for Code in Place 2026.*
