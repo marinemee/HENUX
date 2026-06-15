@@ -1,2 +1,2 @@
- # Ignore local environment files
+.venv/
 .env
